@@ -4,9 +4,9 @@
 This project is developed as part of an Agile practical assignment to understand team collaboration and version control.
 
 ## Team Members
-- Aditi Pawar
-- Nikita Raut
-- Pranjali Pawar
+- Aditi Pawar82
+- Nikita Raut89
+- Pranjali Pawar84
 
 ## Tools Used
 - GitHub
